@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: order-management-spring
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/order_management
+    username: anshu.patel
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
